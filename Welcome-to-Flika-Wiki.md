@@ -1,1 +1,0 @@
-Flika is a python program for Global Cell Analysis written by Kyle Ellefsen and Brett Settle in the Parker Lab, Department of Neurobiology and Behavioral Science, UC Irvine. It is currently in beta testing.  Try it out and tell us about any issues you find!
